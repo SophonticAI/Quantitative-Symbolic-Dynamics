@@ -1,0 +1,172 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "sorts.json",
+  "title": "QSD Canonical Sorts (v13)",
+  "description": "Closed canonical sort vocabulary of Quantitative Symbolic Dynamics (QSD), covering the twenty-one typed operators (fourteen Epoch-I deductive/relational operators and seven Epoch-II embodied pointer, action, circulation, saddle, and coarse-graining operators), their carrier value types, algebraic law forms, and derived discernment factors. Specified in docs/OPERATOR_ALGEBRA.md.",
+  "$defs": {
+    "operator": {
+      "description": "The twenty-one canonical operators of the QSD algebra.",
+      "type": "string",
+      "enum": [
+        "Cl",
+        "neg",
+        "inv",
+        "nf",
+        "pi",
+        "match",
+        "compare",
+        "disj",
+        "sat",
+        "addr",
+        "pol",
+        "sup",
+        "exists",
+        "rho",
+        "cpl",
+        "comm",
+        "transduce",
+        "flux",
+        "quad",
+        "saddle",
+        "cgr"
+      ]
+    },
+    "value_type": {
+      "description": "Typed algebraic carriers consumed and produced by QSD operators.",
+      "type": "string",
+      "enum": [
+        "entity",
+        "atom",
+        "predicate",
+        "rule",
+        "label",
+        "index",
+        "address",
+        "bool",
+        "ordering",
+        "projection_key",
+        "branch",
+        "set",
+        "support_state",
+        "quantity",
+        "constraint_model",
+        "date",
+        "pointer_pair",
+        "coupling_matrix",
+        "resource_state",
+        "path_current",
+        "game_tree",
+        "scale_morphism"
+      ]
+    },
+    "law_form": {
+      "description": "Structural algebraic operator-law forms and the two programme-level meta-law forms.",
+      "type": "string",
+      "enum": [
+        "closure",
+        "involution",
+        "anti_automorphism",
+        "associativity",
+        "quotient",
+        "projection",
+        "equivalence",
+        "order_relation",
+        "argmax_selection",
+        "non_monotonicity",
+        "existence",
+        "disjunction",
+        "satisfaction",
+        "bilinear_coupling",
+        "noncommutativity",
+        "frame_conservation",
+        "kirchhoff_hodge",
+        "quadratic_form",
+        "minimax_duality",
+        "coalition_obstruction",
+        "intertwining_lumpability",
+        "policy_facet",
+        "readout_expression",
+        "transfer_separation",
+        "build_readout_separation"
+      ]
+    },
+    "factor": {
+      "description": "Closed domain-neutral discriminating-factor vocabulary for derived operator discernment grids.",
+      "type": "string",
+      "enum": [
+        "within_region_decodability",
+        "cross_region_transfer",
+        "polarity",
+        "closure_support",
+        "match_support",
+        "inv_mode",
+        "equivalence_status",
+        "branch_role",
+        "branch_cardinality",
+        "disjunct_role",
+        "constraint_kind",
+        "feasible_assignment_cardinality",
+        "feasible_assignment_space",
+        "query_modality",
+        "generation",
+        "projection_coord",
+        "composition_route",
+        "representation_form",
+        "carrier_kind",
+        "comparison_direction",
+        "comparison_threshold",
+        "quantifier_kind",
+        "quantifier_scope",
+        "witness_cardinality",
+        "policy_partition",
+        "candidate_index",
+        "channel_rank_feasibility",
+        "chiral_ring_regime",
+        "chimera_gauge_regime",
+        "chimera_symmetric_shift_regime",
+        "composition_commutativity",
+        "cone_payment_feasibility",
+        "path_current_regime",
+        "zero_progress_regime",
+        "hessian_pair_polarity",
+        "equilibrium_regime",
+        "guarded_or_rescue_regime",
+        "team_bellman_regime",
+        "fibre_dispersion_regime",
+        "macro_bias_regime",
+        "covariance_clumping_regime"
+      ]
+    },
+    "failure_signature": {
+      "description": "Classification of operator expression vs. shortcut failure modes on an evaluation slice.",
+      "type": "string",
+      "enum": [
+        "absent",
+        "computed_unexpressed",
+        "readout_recomputes",
+        "expressed",
+        "surface_shortcut_suspected",
+        "memorization_local_extraction"
+      ]
+    },
+    "support_strength": {
+      "description": "Breadth of independent algebraic/structural witnesses backing a registered law.",
+      "type": "string",
+      "enum": [
+        "conjectural",
+        "single_instance",
+        "multi_instance",
+        "cross_family",
+        "falsified"
+      ]
+    },
+    "crossing_kind": {
+      "description": "Schema evolution mode: instantiating existing sorts or extending the closed vocabulary.",
+      "type": "string",
+      "enum": [
+        "law_instance",
+        "sort_extension"
+      ]
+    }
+  }
+}

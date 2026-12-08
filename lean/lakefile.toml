@@ -1,0 +1,14 @@
+name = "QSD"
+version = "0.13.0"
+defaultTargets = ["QSD"]
+
+[[lean_lib]]
+name = "QSD"
+roots = [
+  "QSD",
+  "QSD.Carriers",
+  "QSD.EpochI",
+  "QSD.EpochII",
+  "QSD.ExtensionCalculus",
+  "QSD.Weave",
+]
