@@ -217,13 +217,17 @@ See also [`examples/heuristic_null_pair.py`](examples/heuristic_null_pair.py) (`
 
 ---
 
+## Citation
+
+Michels, J. D. (2026). *Quantitative Symbolic Dynamics* (v0.13.0). Sophontic Inc. [Release](https://github.com/SophonticAI/Quantitative-Symbolic-Dynamics/releases/tag/v0.13.0) · [Citation metadata](CITATION.cff)
+
 ## Companion Empirical & Generator Release
 
 This repository intentionally stays pure mathematics (`0` external dependencies, `0` NLP corpora or neural checkpoints). For the empirical study, counterfactual evaluation suite, and `QSD`-backed heuristic-null synthetic curriculum generators built on Epoch I of this algebra, see the companion release:
 
 | Companion Repository | Scope | Relationship to `QSD` |
 | :--- | :--- | :--- |
-| [**Sophontic's Geometric Reasoner (`SophonticAI/Geometric-Reasoner-124M`)**](https://github.com/SophonticAI/Geometric-Reasoner-124M) | 14-paper `124M` latent-reasoner monograph series, reproducible `3,000`-pair counterfactual evaluation demo (`3,000 / 3,000` strict flips vs. `31 / 3,000` vanilla GPT-2), `Perturbation Paradigm` evaluation toolkit (`PairRecord/v1`), and `QSD`-backed synthetic curriculum & counterfactual-pair generators across deductive, non-monotonic, relational, conditional, and passage-support families | Imports public `qsd` (`closure`, `closure_stratified`, `apply_policy`, `validate_relation_graph`, `classical_clause_consequence`, `derive_grid`); strictly one-way dependency (`QSD` imports nothing from downstream benchmarks) |
+| [**Geometric Reasoner 124M v1.0.0**](https://github.com/SophonticAI/Geometric-Reasoner-124M/releases/tag/v1.0.0) | Fourteen papers, the 3,000-pair counterfactual evaluation (3,000 strict flips for the reasoner and 31 for vanilla GPT-2), the Perturbation Paradigm toolkit, and counterfactual generators | The Horn, kinship, and conditional-argument generators call the public `qsd` kernel. The evaluation’s original benchmark builders and the passage-edit generator use local checks. |
 
 ---
 
