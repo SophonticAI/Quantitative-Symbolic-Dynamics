@@ -1190,7 +1190,7 @@ theorem polarity_flip_context_conditioned_disposition :
       evalSupportPolarityCell false .neg .openTernary := by
   decide
 
-/-! ## 17. Surjective `Facet ↠ Operator ↠ LawForm` Fiber Bundle
+/-! ## 17. Facet Fibers and the Operator–Law Relation
 
 Operator symbols in `sorts.json` represent universal algebraic law-form groupings, while
 `(operator, carrier, facet)` entries in `registry.py` inhabit the carrier-realization fibers

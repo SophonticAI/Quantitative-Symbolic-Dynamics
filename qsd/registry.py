@@ -940,7 +940,7 @@ CANONICAL_OPERATOR_LAW_FORMS: dict[str, tuple[str, ...]] = {
 def verify_law_form_fiber_bundle(
     entries: tuple[KernelEntry, ...] | None = None,
 ) -> dict[str, tuple[str, ...]]:
-    """Verify the surjective fiber invariant `Facet ->> Operator ->> LawForm`:
+    """Verify coverage and consistency of each operator's required law forms.
     1. Every canonical operator has non-empty claim-bearing facet fiber;
     2. For each operator `op`, the union of witnessed law forms across its claim-bearing
        facets covers `100%` of `CANONICAL_OPERATOR_LAW_FORMS[op]`;

@@ -102,13 +102,13 @@ assert audit.total_obligations_verified == 55 and audit.all_true_kernels_pass an
    - [`lean/QSD/Weave.lean`](lean/QSD/Weave.lean): Monotone, stratified, and cross-epoch port weaves, contextual complement rejoin (`rejoinOwner?`), four-way return coherence, three-way `D ∘ N_θ` routing, and the Output-Policy Conflict Capacity Law.
 
 2. **Exact-`ℚ` Python Kernel & Facet Registry (`qsd/` — Zero External Dependencies):**
-   - [`qsd/sorts.json`](qsd/sorts.json) & [`qsd/registry.py`](qsd/registry.py): Closed `v13` schema (`22` carriers, `21` operators, `33` contrast axes, `17` law forms) paired with `54` `(operator, carrier, facet)` kernel entries (`53` claim-bearing + `1` non-claim-bearing `NAF/naive` audit baseline) and `verify_law_form_fiber_bundle()`.
+   - [`qsd/sorts.json`](qsd/sorts.json) & [`qsd/registry.py`](qsd/registry.py): Closed `v13` schema (`22` carriers, `21` operators, `33` contrast axes, `25` law forms) paired with `54` `(operator, carrier, facet)` kernel entries (`53` claim-bearing + `1` non-claim-bearing `NAF/naive` audit baseline) and `verify_law_form_fiber_bundle()`.
    - [`qsd/epoch_i.py`](qsd/epoch_i.py), [`qsd/pointer_action.py`](qsd/pointer_action.py), & [`qsd/weave.py`](qsd/weave.py): Exact `fractions.Fraction` and discrete evaluators for Epoch I, Epoch II, and compound multi-component weaves.
    - [`qsd/extension_calculus.py`](qsd/extension_calculus.py), [`qsd/transduction.py`](qsd/transduction.py), & [`qsd/cells.py`](qsd/cells.py): Executable dependency posets, coarse staging vs. extracted facet-level dependency graphs (`derive_facet_dependency_graph`), `T → A → K → O → R → S` differential intake, obligation grid derivation (`derive_grid`), and the `55`-obligation constructive impostor verifier.
 
 3. **Mathematical Specifications (`docs/`):**
    - [`docs/OPERATOR_ALGEBRA.md`](docs/OPERATOR_ALGEBRA.md): Carriers, `21` operators (`54` facets), composition pipelines, shortcut signatures, relative completeness, and the `2 × 2` `build_readout_separation` repair table.
-   - [`docs/OPERATOR_LATTICE.md`](docs/OPERATOR_LATTICE.md): Law-form grouping (`Facet ↠ Operator ↠ LawForm`), two-witness vocabulary admission (`v1 → v13`), coarse vs. facet-level dependency posets, and partial-magma `associativity` falsification.
+   - [`docs/OPERATOR_LATTICE.md`](docs/OPERATOR_LATTICE.md): Facets and required law forms, two-witness vocabulary admission (`v1 → v13`), coarse vs. facet-level dependency posets, and partial-magma `associativity` falsification.
    - [`docs/EXTENSION_CALCULUS.md`](docs/EXTENSION_CALCULUS.md): Semantic dependency categories vs. presentations, `ExtensionFiber`, Theorem A, Exchange, Frontier Factorization T3, Canonicity, and both falsifiers.
    - [`docs/WEAVE_ALGEBRA.md`](docs/WEAVE_ALGEBRA.md): Compound operational surfaces `W = (C, P)` across `mixture < parallel < dataflow < interlocked`, stratification, `ι` maps, and port contracts `P1–P4`.
    - [`docs/TRANSDUCTION_AND_PEDAGOGY.md`](docs/TRANSDUCTION_AND_PEDAGOGY.md): Unified `G(θ_op, θ_surface)`, four-way return coherence, three-way `D ∘ N_θ` routing, the eight-class intake cascade, and alternating `BUILD → EXPRESS` scheduling.
@@ -119,7 +119,7 @@ Originated at **Sophontic** by **Julian D. Michels**, `QSD` emerged from small-m
 
 ## Operator Summary (`v13`: `21` Operators, `54` `(operator, carrier, facet)` Entries)
 
-Operator symbols in `qsd/sorts.json` group executable `(operator, carrier, facet)` realizations in `qsd/registry.py` by shared algebraic law form (`verify_law_form_fiber_bundle()`; see [`docs/OPERATOR_LATTICE.md`](docs/OPERATOR_LATTICE.md)).
+The [schema](qsd/sorts.json) lists **25 law forms**. The [operator registry](qsd/registry.py) requires **22 distinct forms** across 21 operators. It also tracks `associativity` by family, since it holds for strict-order composition and fails for some relational tables. The remaining two forms, `transfer_separation` and `build_readout_separation`, apply across the programme. See [The Operator Lattice](docs/OPERATOR_LATTICE.md) for how facets witness these laws.
 
 ### Epoch I — Deductive, Relational, Non-Monotonic, Constraint, and Weave Operators (`14` Operators, `37` Entries)
 
