@@ -4,12 +4,15 @@
 
 ---
 
-## 1. Law-Form Grouping (`Facet ↠ Operator ↠ LawForm`) & Two-Witness Vocabulary Growth
+## 1. Law-Form Grouping & Two-Witness Vocabulary Growth
 
 Two architectural rules govern how `QSD` organizes and extends its operator vocabulary (`qsd/sorts.json` `v13`):
 
-1. **Executable Dispatch Is Keyed by `(operator, carrier, facet)` (`qsd/registry.py`, Surjective `Facet ↠ Operator ↠ LawForm` Bundle):**
-   An operator symbol in `sorts.json` names a **shared algebraic law form** (`LawFormFiberBundle` in `lean/QSD/EpochI.lean` and `verify_law_form_fiber_bundle()` in `qsd/registry.py`), while concrete executable operations are indexed by the three-coordinate key `(operator, carrier, facet)` (`54` registered entries across the `21` operators at `v13`: `53` claim-bearing realizations plus `1` non-claim-bearing `NAF/naive` baseline, checked at import time so every operator's claim-bearing facet fiber covers `100%` of its declared `CANONICAL_OPERATOR_LAW_FORMS` and never falsifies a required law):
+1. **Executable dispatch is keyed by `(operator, carrier, facet)`.**
+   Each of the 54 entries in [the registry](../qsd/registry.py) belongs to one operator. The 53 claim-bearing entries cover all 21 operators. The remaining entry is the `NAF/naive` baseline.
+
+   An operator can require several law forms, and several operators can require the same form. For example, `inv` requires both `involution` and `anti_automorphism`, while `neg` also requires `involution`. The 23 operator–law pairs in `CANONICAL_OPERATOR_LAW_FORMS` therefore use 22 distinct forms. At import time, `verify_law_form_fiber_bundle()` checks that each required form has a witness among the operator’s claim-bearing entries and that none of those entries falsifies a required form. The corresponding Lean structure is [`LawFormFiberBundle`](../lean/QSD/EpochI.lean).
+
    - `neg` has one facet `(neg, atom, polarity/involution)` governed by `involution`;
    - `Cl` spans monotone Horn closure (`horn/least_fixed_point`), locally stratified NAF (`NAF/stratified`), classical contrapositive & disjunctive case-splitting (`clause/modus_tollens_and_case_split`), partial-magma relational chain and graph closure (`relational/partial_magma_uniqueness`, `relational/graph_closure`), associative strict-order closure (`ordering/transitive_closure`), and compound / cross-epoch weaves (`weave/dataflow_monotone_v0`, `weave/stratified_v1`, `weave/cross_epoch_embodied_v1`; see [WEAVE_ALGEBRA.md](WEAVE_ALGEBRA.md));
    - `sat` separates general finite variable satisfaction (`finite_domain/modal_satisfaction`), injective ordered-slot assignments (`schedule/ordered_slot_assignments`), and finite subset selection (`selection/finite_subset_models`);
